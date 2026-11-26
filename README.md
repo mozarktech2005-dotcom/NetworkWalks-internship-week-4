@@ -339,6 +339,7 @@ Furthermore, the password auditing process demonstrated weaknesses in the protec
 These findings highlight the importance of implementing secure authentication mechanisms, proper input validation, access control, strong encryption, and continuous security assessments.
 
 All findings have been documented to support remediation and improve the overall security posture of the application.
+All evidence items are uploaded in the repository 
 
 DISCLAIMER
 
